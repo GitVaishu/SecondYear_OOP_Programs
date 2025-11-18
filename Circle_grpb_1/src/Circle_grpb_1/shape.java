@@ -1,0 +1,18 @@
+package Circle_grpb_1;
+
+abstract class shape {
+ protected String name;
+ public shape(String name)
+ {
+	 this.name=name;
+ }
+ public abstract double getArea();
+ public abstract double getPerimeter();
+ public void display()
+ {
+	 System.out.println("Shape: " + name);
+     System.out.println("Area: " + getArea());
+     System.out.println("Perimeter: " + getPerimeter());
+     System.out.println("--------------------------");
+ }
+}
